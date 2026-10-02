@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-10-02T05:16:02.831Z",
+  "endpoint": "https://chatbotapi.apimatic.io/mcp/plugins",
+  "transport": "Streamable HTTP JSON-RPC from Codex shell",
+  "queries": [],
+  "error": "MCP initialize: HTTP 401; "
+}

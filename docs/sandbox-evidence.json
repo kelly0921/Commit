@@ -1,0 +1,294 @@
+{
+  "checkedAt": "2026-10-02T06:54:25.013Z",
+  "environment": "sandbox",
+  "sdk": "@paypal/paypal-server-sdk@2.5.0",
+  "provenance": "Persisted harness records; not an independent PayPal audit. Automated mock tests are excluded.",
+  "result": "PASS WITH LIMITATIONS",
+  "flows": [
+    {
+      "flowType": "VOID_TEST",
+      "result": "PASS",
+      "orderId": "2FX63631AT738735A",
+      "authorizationId": "25V2180245402410U",
+      "state": "VOIDED",
+      "orderStatus": "COMPLETED",
+      "authorizationStatus": "VOIDED",
+      "amount": "10.00",
+      "currency": "USD",
+      "verifiedAt": "2026-10-02T06:44:15.801Z",
+      "events": [
+        {
+          "at": "2026-10-02T06:01:38.776Z",
+          "operation": "create",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "requestId": "51b7690c-74f5-4876-9541-474a65291555",
+          "debugId": "f285553b28d57",
+          "httpStatus": 201
+        },
+        {
+          "at": "2026-10-02T06:05:58.417Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca44184b14aad",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:18:52.990Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "f733650c79e4e",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:22:08.108Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca4419c5deb9f",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:22:16.556Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca4419c929882",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:22:25.027Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca4419cc71b1d",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:22:33.621Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca4419cfc1d84",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:22:42.016Z",
+          "operation": "getOrder",
+          "status": "CREATED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca4419d318f7f",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:43:23.995Z",
+          "operation": "getOrder",
+          "status": "APPROVED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "f554344771b65",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:43:52.036Z",
+          "operation": "getOrder",
+          "status": "APPROVED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca441bc333d01",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:43:53.119Z",
+          "operation": "authorize",
+          "status": "CREATED",
+          "resourceId": "25V2180245402410U",
+          "requestId": "c570f49e-427e-4fc6-9d25-f468ed7163b6",
+          "debugId": "ca441bc351e31",
+          "httpStatus": 201
+        },
+        {
+          "at": "2026-10-02T06:43:53.468Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca441bc3bca6d",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:43:53.754Z",
+          "operation": "getAuthorization",
+          "status": "CREATED",
+          "resourceId": "25V2180245402410U",
+          "debugId": "ca441bc3debce",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:44:14.089Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca441bcbc9f67",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:44:14.413Z",
+          "operation": "getAuthorization",
+          "status": "CREATED",
+          "resourceId": "25V2180245402410U",
+          "debugId": "ca441bcbed95f",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:44:15.102Z",
+          "operation": "void",
+          "status": "VOIDED",
+          "resourceId": "25V2180245402410U",
+          "requestId": "aa59f2e5-3724-4148-b1fd-be9a072ad10b",
+          "debugId": "ca441bcc0fb04",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:44:15.491Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "2FX63631AT738735A",
+          "debugId": "ca441bcc52f17",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:44:15.789Z",
+          "operation": "getAuthorization",
+          "status": "VOIDED",
+          "resourceId": "25V2180245402410U",
+          "debugId": "ca441bcc799f9",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "flowType": "CAPTURE_TEST",
+      "result": "PASS",
+      "orderId": "0M216757XC0309707",
+      "authorizationId": "8UF15170BL895122T",
+      "captureId": "6G945691FW630243Y",
+      "state": "CAPTURED",
+      "orderStatus": "COMPLETED",
+      "authorizationStatus": "CAPTURED",
+      "captureStatus": "COMPLETED",
+      "amount": "10.00",
+      "currency": "USD",
+      "capturedAmount": "10.00",
+      "verifiedAt": "2026-10-02T06:50:04.094Z",
+      "events": [
+        {
+          "at": "2026-10-02T06:46:07.004Z",
+          "operation": "create",
+          "status": "CREATED",
+          "resourceId": "0M216757XC0309707",
+          "requestId": "d61b49c8-3e45-450c-98c3-64882b5c8437",
+          "debugId": "ca441bf7c6ab7",
+          "httpStatus": 201
+        },
+        {
+          "at": "2026-10-02T06:47:45.146Z",
+          "operation": "getOrder",
+          "status": "APPROVED",
+          "resourceId": "0M216757XC0309707",
+          "debugId": "ca441c1e43abf",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:47:46.452Z",
+          "operation": "authorize",
+          "status": "CREATED",
+          "resourceId": "8UF15170BL895122T",
+          "requestId": "eb5dab4e-60d5-4938-aeea-e03aeb8c372c",
+          "debugId": "ca441c1e61de3",
+          "httpStatus": 201
+        },
+        {
+          "at": "2026-10-02T06:47:46.926Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "0M216757XC0309707",
+          "debugId": "ca441c1ee3d3a",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:47:47.469Z",
+          "operation": "getAuthorization",
+          "status": "CREATED",
+          "resourceId": "8UF15170BL895122T",
+          "debugId": "ca441c1f11a63",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:49:07.331Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "0M216757XC0309707",
+          "debugId": "f971601eb7c5a",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:49:07.658Z",
+          "operation": "getAuthorization",
+          "status": "CREATED",
+          "resourceId": "8UF15170BL895122T",
+          "debugId": "f971601031234",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:50:00.947Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "0M216757XC0309707",
+          "debugId": "ca441c5334f34",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:50:01.261Z",
+          "operation": "getAuthorization",
+          "status": "CREATED",
+          "resourceId": "8UF15170BL895122T",
+          "debugId": "ca441c536bcad",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:50:02.960Z",
+          "operation": "capture",
+          "status": "COMPLETED",
+          "resourceId": "6G945691FW630243Y",
+          "requestId": "49e0e1ae-7b46-4634-b535-ff3d49175fde",
+          "debugId": "ca441c538f884",
+          "httpStatus": 201
+        },
+        {
+          "at": "2026-10-02T06:50:03.359Z",
+          "operation": "getOrder",
+          "status": "COMPLETED",
+          "resourceId": "0M216757XC0309707",
+          "debugId": "ca441c5433955",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:50:03.772Z",
+          "operation": "getAuthorization",
+          "status": "CAPTURED",
+          "resourceId": "8UF15170BL895122T",
+          "debugId": "ca441c545dd4a",
+          "httpStatus": 200
+        },
+        {
+          "at": "2026-10-02T06:50:04.094Z",
+          "operation": "getCapture",
+          "status": "COMPLETED",
+          "resourceId": "6G945691FW630243Y",
+          "debugId": "ca441c54868ea",
+          "httpStatus": 200
+        }
+      ]
+    }
+  ]
+}

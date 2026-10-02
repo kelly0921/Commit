@@ -1,0 +1,35 @@
+{
+  "verifiedAt": "2026-10-02T08:31:30.997Z",
+  "mode": "LIVE_OPENAI",
+  "route": "http://127.0.0.1:3002/proposal",
+  "interpretationReview": "PASS",
+  "privateConfirmation": "PASS",
+  "proposal": {
+    "id": "705b52b8-1ff1-46eb-b536-2b266c9504f8",
+    "revision": 2,
+    "package_id": "summit-lodge",
+    "explanation_source": "OPENAI",
+    "created_at": "2026-10-02T08:29:40.484Z"
+  },
+  "allocations": [
+    {
+      "user_id": "alex",
+      "share_cents": 33500
+    },
+    {
+      "user_id": "kelly",
+      "share_cents": 39000
+    },
+    {
+      "user_id": "lawrence",
+      "share_cents": 33500
+    },
+    {
+      "user_id": "sarah",
+      "share_cents": 39500
+    }
+  ],
+  "commitmentRows": 0,
+  "capturedCents": 0,
+  "browserFlow": "PASS"
+}

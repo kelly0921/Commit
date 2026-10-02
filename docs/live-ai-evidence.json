@@ -1,0 +1,128 @@
+{
+  "verifiedAt": "2026-10-02T08:26:36.266Z",
+  "mode": "LIVE_OPENAI",
+  "model": "gpt-5.6-terra",
+  "syntheticDataOnly": true,
+  "interpreter": [
+    {
+      "persona": "kelly",
+      "source": "OPENAI",
+      "validated": true,
+      "confirmed": true,
+      "parsed": {
+        "hardMax": 450,
+        "preferredMax": 400,
+        "requirements": [
+          {
+            "key": "rentalsRequired",
+            "value": true,
+            "visibility": "PRIVATE"
+          }
+        ],
+        "preferences": [],
+        "confidence": 0.99,
+        "clarifications": []
+      }
+    },
+    {
+      "persona": "lawrence",
+      "source": "OPENAI",
+      "validated": true,
+      "confirmed": true,
+      "parsed": {
+        "hardMax": 400,
+        "preferredMax": null,
+        "requirements": [
+          {
+            "key": "rentalsRequired",
+            "value": false,
+            "visibility": "PRIVATE"
+          }
+        ],
+        "preferences": [],
+        "confidence": 0.99,
+        "clarifications": []
+      }
+    },
+    {
+      "persona": "sarah",
+      "source": "OPENAI",
+      "validated": true,
+      "confirmed": true,
+      "parsed": {
+        "hardMax": 500,
+        "preferredMax": null,
+        "requirements": [
+          {
+            "key": "ownBed",
+            "value": true,
+            "visibility": "PRIVATE"
+          }
+        ],
+        "preferences": [],
+        "confidence": 0.99,
+        "clarifications": []
+      }
+    },
+    {
+      "persona": "alex",
+      "source": "OPENAI",
+      "validated": true,
+      "confirmed": true,
+      "parsed": {
+        "hardMax": 350,
+        "preferredMax": null,
+        "requirements": [],
+        "preferences": [
+          {
+            "key": "canDrive",
+            "value": true,
+            "visibility": "PRIVATE",
+            "weight": 5
+          }
+        ],
+        "confidence": 1,
+        "clarifications": []
+      }
+    }
+  ],
+  "negativeInterpretation": [
+    {
+      "case": "natural-language preference and absolute ceiling",
+      "passed": true
+    },
+    {
+      "case": "unsupported hard requirement blocked",
+      "passed": true
+    }
+  ],
+  "proposal": {
+    "id": "d18b80ab-f2a9-46d5-a815-7e5075c7a018",
+    "revision": 5,
+    "packageId": "summit-lodge",
+    "totalCents": 145500,
+    "allocations": [
+      {
+        "persona": "kelly",
+        "shareCents": 39000
+      },
+      {
+        "persona": "lawrence",
+        "shareCents": 33500
+      },
+      {
+        "persona": "sarah",
+        "shareCents": 39500
+      },
+      {
+        "persona": "alex",
+        "shareCents": 33500
+      }
+    ],
+    "explanation": "Summit Lodge meets every participant’s confirmed hard requirements. It has the best preference score; lower total cost breaks any ties. The group total is $1,455.00, allocated exactly across 4 people. Shared lodging and parking costs are split equally. Each person pays only their own add-ons.",
+    "source": "OPENAI"
+  },
+  "privacy": "PASS",
+  "persistence": "PASS",
+  "status": "PASS"
+}

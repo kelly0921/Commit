@@ -1,0 +1,24 @@
+{
+  "name": "commit-paypal-spike",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "tsc && node scripts/build-product.mjs",
+    "dev:product": "node --env-file-if-exists=.env --import tsx src/product/server.ts",
+    "start:product": "node --env-file-if-exists=.env dist/src/product/server.js",
+    "verify:ai": "node --env-file-if-exists=.env --import tsx scripts/verify-live-ai.mjs",
+    "evidence": "node scripts/collect-evidence.mjs",
+    "start": "node --env-file-if-exists=.env dist/src/server.js"
+  },
+  "dependencies": { "@paypal/paypal-server-sdk": "2.5.0" },
+  "devDependencies": {
+    "@types/node": "26.6.4",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
