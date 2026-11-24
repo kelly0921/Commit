@@ -1,0 +1,398 @@
+[
+  {
+    "study": 1,
+    "requestedWidth": 320,
+    "bodyWidth": 320,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 320,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 2,
+    "requestedWidth": 320,
+    "bodyWidth": 305,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review my share↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 305,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 3,
+    "requestedWidth": 320,
+    "bodyWidth": 320,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review final purchase↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 320,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 4,
+    "requestedWidth": 320,
+    "bodyWidth": 305,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Continue with PayPal↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 305,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 5,
+    "requestedWidth": 320,
+    "bodyWidth": 320,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review $390↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px"
+    ],
+    "scrollWidth": 320,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 6,
+    "requestedWidth": 320,
+    "bodyWidth": 320,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 320,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 7,
+    "requestedWidth": 320,
+    "bodyWidth": 320,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px"
+    ],
+    "scrollWidth": 320,
+    "width": 320,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 1,
+    "requestedWidth": 390,
+    "bodyWidth": 390,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 390,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 2,
+    "requestedWidth": 390,
+    "bodyWidth": 375,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review my share↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 375,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 3,
+    "requestedWidth": 390,
+    "bodyWidth": 390,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review final purchase↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 390,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 4,
+    "requestedWidth": 390,
+    "bodyWidth": 390,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Continue with PayPal↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 390,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 5,
+    "requestedWidth": 390,
+    "bodyWidth": 390,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review $390↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px"
+    ],
+    "scrollWidth": 390,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 6,
+    "requestedWidth": 390,
+    "bodyWidth": 375,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 375,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 7,
+    "requestedWidth": 390,
+    "bodyWidth": 390,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px"
+    ],
+    "scrollWidth": 390,
+    "width": 390,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 1,
+    "requestedWidth": 430,
+    "bodyWidth": 430,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 430,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 2,
+    "requestedWidth": 430,
+    "bodyWidth": 415,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review my share↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 415,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 3,
+    "requestedWidth": 430,
+    "bodyWidth": 430,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review final purchase↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 430,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 4,
+    "requestedWidth": 430,
+    "bodyWidth": 430,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Continue with PayPal↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 430,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 5,
+    "requestedWidth": 430,
+    "bodyWidth": 430,
+    "buttons": [
+      {
+        "height": 48,
+        "label": "Review $390↗"
+      }
+    ],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px"
+    ],
+    "scrollWidth": 430,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 6,
+    "requestedWidth": 430,
+    "bodyWidth": 430,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px",
+      "12px",
+      "12px",
+      "12px",
+      "12px"
+    ],
+    "scrollWidth": 430,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  },
+  {
+    "study": 7,
+    "requestedWidth": 430,
+    "bodyWidth": 430,
+    "buttons": [],
+    "fontLoaded": true,
+    "importantSmallText": [
+      "12px"
+    ],
+    "scrollWidth": 430,
+    "width": 430,
+    "kind": "Proposal study only, not application validation"
+  }
+]

@@ -24,7 +24,7 @@ test('remainder is stable by member ID and every cent is conserved',()=>{
   assert.equal(result.selected!.totalCents,145538);assert.equal(result.selected!.allocations.reduce((n,a)=>n+a.shareCents,0),145538);
   assert.throws(()=>splitShared(5,['a','a']));assert.throws(()=>cents(4.005));
 });
-test('soft preferences rank before price, stable package ID resolves equal scores and prices',()=>{
+test('preference fit contributes to bounded value; stable package ID resolves equal value and price',()=>{
   const m=members();m[0]!.preferences.push({key:'distanceMinutes',value:5,weight:5,visibility:'PRIVATE'});
   assert.equal(solve(PACKAGES,m).selected?.packageId,'summit-lodge');
   const cheap={...PACKAGES[1]!,id:'z',sharedBaseCostCents:96000,distanceMinutes:100};const close={...cheap,id:'a',sharedBaseCostCents:96400,distanceMinutes:5};

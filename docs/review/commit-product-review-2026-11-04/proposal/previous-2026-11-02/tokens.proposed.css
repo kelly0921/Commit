@@ -1,0 +1,59 @@
+/* DESIGN PROPOSAL ONLY. Not imported by the application or merchant build. */
+:root {
+  --commit-canvas: #FAF6EE;
+  --commit-surface: #FFFDF8;
+  --commit-surface-quiet: #F1E7D9;
+  --commit-apricot: #F6DBC3;
+  --commit-ink: #2D251B;
+  --commit-muted: #6B6053;
+  --commit-action: #AD4E25;
+  --commit-action-hover: #913D1C;
+  --commit-action-soft: #FCECDD;
+  --commit-progress: #526735;
+  --commit-progress-soft: #E9EEDA;
+  --commit-sage: #88966D; /* illustration only; not small text */
+  --commit-ochre: #BB954A; /* illustration only; not small text */
+  --commit-border: #D9CDBB;
+  --commit-control-border: #978774;
+  --commit-pending: #855318;
+  --commit-pending-soft: #F9E7D0;
+  --commit-error: #A1392D;
+  --commit-error-soft: #FBEDE7;
+  --commit-financial-ink: #432B1F;
+  --commit-financial-well: #F3E9DC;
+  --commit-on-dark: #FFFDF8;
+  --commit-focus: #AD4E25;
+  --commit-font: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --commit-type-title: 26px;
+  --commit-type-section: 18px;
+  --commit-type-body: 14px;
+  --commit-type-meta: 12px;
+  --commit-type-label: 11px;
+  --commit-type-share: 48px;
+  --commit-type-total: 36px;
+  --commit-space-1: 4px;
+  --commit-space-2: 8px;
+  --commit-space-3: 12px;
+  --commit-space-4: 16px;
+  --commit-space-5: 20px;
+  --commit-space-6: 24px;
+  --commit-space-8: 32px;
+  --commit-space-10: 40px;
+  --commit-radius-control: 12px;
+  --commit-radius-object: 16px;
+  --commit-radius-sheet: 24px;
+  --commit-radius-node: 50%;
+  --commit-node: 48px;
+  --commit-node-small: 44px;
+  --commit-check: 18px;
+  --commit-target: 44px;
+  --commit-button: 48px;
+  --commit-path: 3px;
+  --commit-consumer-max: 600px;
+  --commit-shadow-object: 0 3px 12px rgb(67 43 31 / 6%);
+  --commit-shadow-sheet: 0 -10px 32px rgb(67 43 31 / 12%);
+  --commit-motion-tap: 140ms;
+  --commit-motion-state: 220ms;
+  --commit-motion-milestone: 400ms;
+  --commit-ease: cubic-bezier(.2,.8,.2,1);
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id":"shared-stay","version":"1","title":"Four-person stay","category":"STAY","merchant":{"id":"sample-stay-merchant","name":"Sample Stays"},"sourceKind":"FICTIONAL_MERCHANT_QUOTE","groupSize":4,"validForSeconds":1800,
+    "terms":{"startDate":"2027-02-12","endDate":"2027-02-14","cancelBy":"2027-02-05","refundPercent":100,"fulfillment":"Fictional two-night stay. No reservation, inventory hold or supplier order is placed."},
+    "attributes":{"rating":4.6,"reviewCount":240,"accommodationQuality":4,"distanceMinutes":12,"parkingIncluded":true,"wifiRequired":true,"breakfastRequired":false,"flexibleCancellationRequired":true},
+    "benefits":[
+      {"id":"private-a","label":"Private room A","mode":"SINGLE","required":true,"inventory":1,"feature":"OWN_BED","privateRoom":true,"privateBathroom":false,"detail":"One declared private room with one bed; shared bathroom."},
+      {"id":"private-b","label":"Private room B","mode":"SINGLE","required":true,"inventory":1,"feature":"OWN_BED","privateRoom":true,"privateBathroom":false,"detail":"One declared private room with one bed; shared bathroom."},
+      {"id":"shared-a","label":"Shared-bedroom bed A","mode":"SINGLE","required":true,"inventory":1,"feature":"OWN_BED","privateRoom":false,"privateBathroom":false,"detail":"One separate bed in the declared shared bedroom; shared bathroom."},
+      {"id":"shared-b","label":"Shared-bedroom bed B","mode":"SINGLE","required":true,"inventory":1,"feature":"OWN_BED","privateRoom":false,"privateBathroom":false,"detail":"One separate bed in the same shared bedroom; shared bathroom."},
+      {"id":"equipment","label":"Equipment rental","mode":"MULTIPLE","required":false,"inventory":4,"feature":"EQUIPMENT_RENTAL","privateRoom":false,"privateBathroom":false,"detail":"One equipment rental per selected person. This is not a car rental. The listed price includes the quoted tax."}
+    ],
+    "lines":[
+      {"id":"common","label":"Shared living spaces","kind":"ITEM","unitPriceCents":40000,"unitCostCents":25000,"benefitId":null,"basis":"FIXED","allocation":"GROUP_CHOICE"},
+      {"id":"room-a","label":"Private room A","kind":"ITEM","unitPriceCents":26000,"unitCostCents":18000,"benefitId":"private-a","basis":"FIXED","allocation":"BENEFICIARIES"},
+      {"id":"room-b","label":"Private room B","kind":"ITEM","unitPriceCents":26000,"unitCostCents":18000,"benefitId":"private-b","basis":"FIXED","allocation":"BENEFICIARIES"},
+      {"id":"bed-a","label":"Shared-bedroom bed A","kind":"ITEM","unitPriceCents":15000,"unitCostCents":10000,"benefitId":"shared-a","basis":"FIXED","allocation":"BENEFICIARIES"},
+      {"id":"bed-b","label":"Shared-bedroom bed B","kind":"ITEM","unitPriceCents":15000,"unitCostCents":10000,"benefitId":"shared-b","basis":"FIXED","allocation":"BENEFICIARIES"},
+      {"id":"equipment-rental","label":"Equipment rental","kind":"ITEM","unitPriceCents":5500,"unitCostCents":3000,"benefitId":"equipment","basis":"PER_RECIPIENT","allocation":"BENEFICIARIES"},
+      {"id":"cleaning","label":"Cleaning fee","kind":"FEE","unitPriceCents":8000,"unitCostCents":5000,"benefitId":null,"basis":"FIXED","allocation":"GROUP_EQUAL"},
+      {"id":"tax","label":"Quoted base-stay tax","kind":"TAX","unitPriceCents":10000,"unitCostCents":10000,"benefitId":null,"basis":"FIXED","allocation":"GROUP_EQUAL"}
+    ],
+    "merchantBoundaries":{"minimumTotalCents":130000,"minimumMarginBps":1500,"maximumDiscountCents":0,"eligibleStartDate":"2027-02-01","eligibleEndDate":"2027-02-28"}
+  },
+  {
+    "id":"shared-gift","version":"1","title":"Shared gift purchase","category":"SHARED_PURCHASE","merchant":{"id":"sample-goods-merchant","name":"Sample Goods"},"sourceKind":"FICTIONAL_MERCHANT_QUOTE","groupSize":4,"validForSeconds":1800,
+    "terms":{"startDate":"2027-02-10","endDate":"2027-02-10","cancelBy":"2027-02-01","refundPercent":100,"fulfillment":"One fictional gift for one recipient, not one gift per contributor. Delivery terms are illustrative; no order is placed."},
+    "attributes":{"rating":4.7,"reviewCount":150,"accommodationQuality":null,"distanceMinutes":null,"parkingIncluded":null,"wifiRequired":null,"breakfastRequired":null,"flexibleCancellationRequired":true},
+    "benefits":[
+      {"id":"group-gift","label":"One shared gift purchase","mode":"ALL","required":true,"inventory":1,"feature":"GROUP_PURCHASE","privateRoom":false,"privateBathroom":false,"detail":"All participants contribute to one gift for the group's intended recipient. Contributions do not give each person a separate gift."}
+    ],
+    "lines":[
+      {"id":"gift","label":"Gift bundle","kind":"ITEM","unitPriceCents":24000,"unitCostCents":12000,"benefitId":null,"basis":"FIXED","allocation":"GROUP_CHOICE"},
+      {"id":"delivery","label":"Quoted delivery","kind":"FEE","unitPriceCents":1200,"unitCostCents":1000,"benefitId":null,"basis":"FIXED","allocation":"GROUP_EQUAL"},
+      {"id":"tax","label":"Quoted tax","kind":"TAX","unitPriceCents":1800,"unitCostCents":1800,"benefitId":null,"basis":"FIXED","allocation":"GROUP_EQUAL"},
+      {"id":"discount","label":"Merchant gift discount","kind":"DISCOUNT","unitPriceCents":1000,"unitCostCents":0,"benefitId":null,"basis":"FIXED","allocation":"GROUP_EQUAL"}
+    ],
+    "merchantBoundaries":{"minimumTotalCents":20000,"minimumMarginBps":1500,"maximumDiscountCents":1000,"eligibleStartDate":"2027-02-01","eligibleEndDate":"2027-02-28"}
+  }
+]

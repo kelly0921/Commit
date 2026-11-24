@@ -1,0 +1,183 @@
+{
+  "capturedAt": "2026-10-04T07:18:20.578Z",
+  "operation": "read-only runtime/credential-presence/browser inventory inspection; documentation only",
+  "applicationChanged": false,
+  "paymentIntegrationChanged": false,
+  "stagingUrl": null,
+  "hostingAccessConfigured": false,
+  "publicOriginsConfigured": false,
+  "pushConfigurationReady": false,
+  "generatedVapidKeys": false,
+  "externalBrowsersAvailable": false,
+  "mobileDevicesAvailable": false,
+  "stagingDeploymentPerformed": false,
+  "realProviderOperations": 0,
+  "newPhase61DeviceTests": 0,
+  "regressionBaseline": {
+    "phase": "6",
+    "tests": 236,
+    "passed": 236,
+    "typecheck": "PASS",
+    "build": "PASS",
+    "phase61Rerun": false
+  },
+  "historicalDatabaseComparison": "PASS",
+  "historicalTables": {
+    "capture_sagas": {
+      "rows": 3,
+      "sha256": "d5034feca4042c151b0879ee807078a5cf668bdb4337c9f8f711f05529629959"
+    },
+    "commitments": {
+      "rows": 36,
+      "sha256": "3842c0a38fc89cb80be169808ef1af2379c6dddc5f6e902505f7a9d6854d61b3"
+    },
+    "constraints": {
+      "rows": 24,
+      "sha256": "01306d9e298d27f64b5db6a638a813246b5647be62f14b57c79885bf3adaad9a"
+    },
+    "financial_steps": {
+      "rows": 36,
+      "sha256": "8ddb7f4a196822af986e823df5b7fe3e49fd9befc4307ad75297af73b5528c8f"
+    },
+    "group_catalogs": {
+      "rows": 1,
+      "sha256": "88d796f522ca5cfacd327b422d9cd0e93ff9e401b018a8e11f0ce99719da093e"
+    },
+    "group_members": {
+      "rows": 24,
+      "sha256": "eaecdfa8a5299b9bb1c4f74223100847425c2f784ca04a9bf7fba89ec358c685"
+    },
+    "groups": {
+      "rows": 6,
+      "sha256": "96f5f6a108b99ac064ae23f820e1ecbc422abec1d4b42a5663758667f32d87dd"
+    },
+    "merchant_offer_versions": {
+      "rows": 1,
+      "sha256": "cb7677271e79e57467629160464811e8d4eb6c84cd2c0c1f321d9349ef47e445"
+    },
+    "merchant_offers": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "merchant_packages": {
+      "rows": 6,
+      "sha256": "2cfcc92e3d0264a29529d41ddb993f3600429ebae9bf242d0a179d1a7d7bd81d"
+    },
+    "merchants": {
+      "rows": 1,
+      "sha256": "e2e2a5f05d3cd7feb4261aea68a53f1e48c961981e78c744dff97ae23b74e8ad"
+    },
+    "offer_applications": {
+      "rows": 1,
+      "sha256": "26f112b832d1f79d0706e41edcfa69d40db7f6cba8f7a729f2f2d162ebcf8f5e"
+    },
+    "offer_simulations": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "payment_events": {
+      "rows": 301,
+      "sha256": "ae579a8c1a553d2e1c049dfd76b34e840cf9230b31b583eac5eef813b1fbb945"
+    },
+    "proposal_allocations": {
+      "rows": 36,
+      "sha256": "56b49620d4f24422c6f726ec19ef6ccf31c853f08de2a14bd332e07f2ae95b92"
+    },
+    "proposals": {
+      "rows": 9,
+      "sha256": "b48031871bb7830b8fff3a06a68ab836a4c4772832c42ae6a9e44b7fc75eff81"
+    },
+    "purchase_goals": {
+      "rows": 6,
+      "sha256": "81ad254f8a12e60860f23c66f2590d996c046934ecac067d08670a418f556787"
+    },
+    "users": {
+      "rows": 4,
+      "sha256": "6181851bef725b9259e14d363159697de0eda2063c493cf7011b10ca2993e0ae"
+    }
+  },
+  "frozenHashes": {
+    "docs/assets/phase-6/activity-phone.jpg": "3e16da44ba251f2542dbb3129c78974e2ec95b26975d8b755e586f9644b4794a",
+    "docs/assets/phase-6/agentic-acceptance.json": "a3b3c042654d940f22f3482405ade2fdc6a3fd86c76c5adaffa7368a12d4d3cf",
+    "docs/assets/phase-6/browser-observations.json": "4fcf23742017fe11ab34b0dfef7339044edca2eb57e62177480d73d203db8557",
+    "docs/assets/phase-6/build.txt": "17924b0e448028602c4e2274ee8747055b26a24f71e085473a49b75a698f1d99",
+    "docs/assets/phase-6/fresh-group-phone.jpg": "9b55d0d8caa42731aef27c707e1d6d090333c835d282f79128515285f7ff4689",
+    "docs/assets/phase-6/isolation-after.json": "4f2a2af1159e6907265898879350809832f6cc71c434241236e2544fe5434741",
+    "docs/assets/phase-6/isolation-before.json": "608e150602a81823cb0ccbee3eab61057bd366f774c2790e92945a975d6f1e3c",
+    "docs/assets/phase-6/mandate-phone.jpg": "d90423ba356097bd5eda36287cd5daedd9ac108521beb96e6ddf6403777397bd",
+    "docs/assets/phase-6/merchant-policy-browser.jpg": "8225ba8ffee2d36456aee569a995cc62ca59be34595c8a90b4d523e36837cf77",
+    "docs/assets/phase-6/merchant-simulation-browser.jpg": "90b4166166ddd7c6d3e254b09bcfdb8b280370af29b1eaec59a8302ef92ae101",
+    "docs/assets/phase-6/replay-browser.jpg": "5d1475c7f89f9dcfc1baf08ca2fce7a57be7bc2d443048a669ec09d2b6b8dae1",
+    "docs/assets/phase-6/test-run.txt": "675691ef24e7d71efcfdc522a9dc25e706fc57156849f0c7d3fc9b852c931ca0",
+    "docs/assets/phase-6/typecheck.txt": "8a06270f26bb05bd0b195e41f32f70d4e9999276bad50714cefca4eaf0553cd8",
+    "docs/assets/phase-6/updates-phone.jpg": "fd55dcc3ae7f056772afe7dafbcfb08b6b682fad725e36520279ca090dbe8e6c",
+    "docs/phase-6-agentic-pwa-report.md": "b4b5dce3ab04ce8f03497d6c46b399087fe98b98b431bf51b87bcf6a816d65f9",
+    "docs/AGENTIC_MODEL.md": "95ed0df53b2900272104d0ea61e1b1228b0720d568c10c5f037dea82b0099b90",
+    "src/merchant/demand.ts": "23be91bbee0ddd8175bf17518b1cb375fdce84070f469bbbd81212f843e3d74c",
+    "src/merchant/offers.ts": "36d6c61058eb97fd474378db9ad2d2f377e6aa65650379ebed87f391a21fe6e5",
+    "src/merchant/provider.ts": "1f5bf48c67c8d5ec56c7e9b892bea611dbae86b9e4b1e99cc7aab813bcdf7e5e",
+    "src/merchant/server.ts": "a69140b6b75fbcc0b389b5544a646aec0fd52210f0b89b8098eff43f82d95682",
+    "src/merchant-ui/adapter.ts": "97fef8bc3176b036656e2f619637757198d196267d98d3998887cce7f4dcdebb",
+    "src/merchant-ui/model.ts": "a5bca1330d017614dd011a5b224a7013638d28d8c2d278b9d913c06e894744dc",
+    "src/merchant-ui/offers.tsx": "4bc551f8ae31ce515fb0367a8fe8aa9a8b43e30d15831952997c3f4b5e3a0c70",
+    "src/merchant-ui/policy.tsx": "cb27917607ae23602623330d1c539d946b8430b538f193ce0f24806f49dc7333",
+    "src/merchant-ui/scoped-query.ts": "974148027912e7c0f156e7fc48ad188701f48996f3eea426c5d02777b43263bd",
+    "src/merchant-ui/studio.tsx": "a3f7808ea6af4a46057f437624396927a396ec103175c8cfda1d8dc5d2d8fbf5",
+    "src/model.ts": "4c24ae48ef1cd30f88ef9bac1a1cfac441e05f09baebf6f4b5991caacb597286",
+    "src/payments.ts": "6bb96e2b7cc7d22c531137b38c3f0ae8690cf77a807ae86295aa22b53552cb2f",
+    "src/paypal.ts": "19733714d5727419e871cdacba962c796dac7cc008f7ee6f4e73adb9f00eab10",
+    "src/product/agents.ts": "317ba90f29403c97a031a0b3239a6b6def3e20f20767f6fa9f3d1959d7502392",
+    "src/product/ai.ts": "c28f88fedbf03d1a1f3b6be0aeb4da9922f86a769b485715e1e1e7db4206aa6f",
+    "src/product/authority.ts": "abb3f7460e8f5eaa91c1ff11512eeb5a338199b8ee87cff7b84440c91b19849a",
+    "src/product/capture-saga.ts": "4db3585f0300e7c5146103dccc3d93a291c3bf726aca03dfa62f39fe8ea0b7c2",
+    "src/product/catalog.ts": "23c2ed21a81bbc1bf64f4bfcbfac44e114887d3b4aa1f1c61c7f5ab6a93f8aeb",
+    "src/product/commitments.ts": "10009a4a31d8c5878dddbd891ca0abf3d41ac58869cadf2d17111f13d623ef89",
+    "src/product/communication.ts": "db36496508a68c4f757f169a6004393a534912867603878bc8758e4119b8047c",
+    "src/product/db.ts": "2736b91f6ebd942b7537f0e6a9d7f6b506c0b1a3d561893ed37ba00bd648aec3",
+    "src/product/demand-projection.ts": "9bde7cb596c34dd67d7368e2bc414f72ff84947e07e8d02362123915ecd37a74",
+    "src/product/domain.ts": "ed812bcede4a7cf8813538c53c68cd3c2fdc9247f3cbe309b04a3af10c462ad4",
+    "src/product/migration-2.sql": "4e42ea68d89e29ecb7daa38d71e067a7f921a89d663967e97c50899bbc59f1dc",
+    "src/product/migration-3.sql": "3f6ae14982f05e05bb714c4920dd6d0c7e0faee796860bbed811fba286e83eec",
+    "src/product/migration-4.sql": "cf49091b6f008953de0f88322cca14432ed46d009e0165eab96c1cf7c6b5c3b6",
+    "src/product/migration-5.sql": "b5798b85c7c8e2331ecab35cbd0cb2d0e70dda24ca58138b3575013f8b4fbd00",
+    "src/product/migration-6.sql": "5c0b467681d60d711cdb927499ae9920842b2140b3a5806d90953e4ddb1ca1ef",
+    "src/product/offers.ts": "1973c922068345fbb00b82f159c6494c4c9db721175bdacdd36f4a35922df65f",
+    "src/product/schema.sql": "5da5bc0f136b2eba1215a4dc748e8dc5211411a0eb512e821adc9ae2b7557a87",
+    "src/product/seed.ts": "7944160729cbca208bf746141315cb5e3964bb66716366661b998d023e21c9dd",
+    "src/product/server.ts": "27bd11d5218f541e37436a9dd761ff8f344ddad634883c68dee6e0bb927ca1fc",
+    "src/product/service.ts": "0d4b56d4f9a039cc67915ba007a2d3a4e68cf65d67cc6919f54139b4f6185128",
+    "src/product/solver.ts": "f057d93821ba046cdb8ebcb6a2c390f99b0b5e02459944120fe4bdd50b87c9f3",
+    "src/server.ts": "b4ab53e09497907315ac491bcf96510174ad2851bf3fef7daab1b5f8f4925dde",
+    "src/store.ts": "aa8e21de0a1c3176d68dc441511d556401908e206f509cb66918c0eb94661065",
+    "product-public/agent-ui.js": "11d2e4c0b0321551863906111003ae91a70bc33e3c3558403b136a91e31772b6",
+    "product-public/app.js": "f05e95e2aae9b592c271cf6c0bc11a461f1397d6b0dcae881d5f412e3a266545",
+    "product-public/icons/commit-192.png": "a02f1afbc5121d452b54fe79494cad47b275efa2b7a8322432d7476ce964c37c",
+    "product-public/icons/commit-512.png": "9bc6a3f2aa526a277a92d550393f8833fdf1e561ce69144b322cabe662c0bf73",
+    "product-public/icons/commit-maskable-512.png": "d8a7376fc485ad200667b6fda82756a40940c918def029fc6fd413d7a06ef3d8",
+    "product-public/index.html": "4d0bca06956e4d2aa1104c44d58c8ea0c8e841302899030b9171568ab1bec10f",
+    "product-public/manifest.webmanifest": "bb64f14fb2bc6fe3a46c455a04e2a7cbaf65b1f4ab7b9ac760a8c70230fe54cb",
+    "product-public/offers.js": "c29ecc1cc9b10d36635cb6f06083237ad4e5f100313271ac8c3163e78b76cad3",
+    "product-public/offline.html": "11b2b6b89a016d055eb267d0412c87ec688a38c33b5629b2b1c1b5c5385fd329",
+    "product-public/pwa.js": "5f872dbe1ab84d8ccdf62baca72e234f99f6d4b4f87acb0fc2822c92c60cccd4",
+    "product-public/replay.json": "3e173c7f5f07ff29954daf3e0c5ef6a9102a0ecfe43395d9ea62919d8ff6d3c3",
+    "product-public/styles.css": "a3bb3dd1969d59beb7ef2759be924100648fc1acc2558b757ff7068b3b1c8677",
+    "product-public/sw.js": "5605bcefae1eb59224e69169a5d320948c9d2de157c79a5646483549ab5e05fe",
+    "product-public/views.js": "7607f22137b4d279896a97f017a33a37d2f8bfe6fa27e926f4024f411ffee04d",
+    "merchant-public/index.html": "66219ea5197fb474f712c05cb413fbf089589ad398d9bb8f3bfe5e49ff938c20",
+    "merchant-public/merchant.css": "caea757fe6d2e061ea496ad3fd39f2b372e072d065286bd4d835ddcfbd7c93a6",
+    "merchant-public/merchant.js": "ada7ad9daee70fa8736381bf63caa93bd68162505f7ba3a528be6570d7440afc"
+  },
+  "documentationScan": {
+    "files": 2,
+    "configuredValues": 4,
+    "leaks": 0
+  },
+  "pending": [
+    "host/access",
+    "DNS/origins",
+    "staging VAPID/contact",
+    "protected deployment/reset",
+    "external installation/push/device tests",
+    "post-deployment full regression and smoke"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "currency": "USD",
+  "quote": {
+    "merchantId": "fictional-gift-store",
+    "quoteId": "illustrative-gift",
+    "version": "1",
+    "termsHash": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "quotedTotalCents": 10000,
+  "participantIds": ["a", "b", "c", "d", "e"],
+  "items": [
+    {
+      "id": "gift",
+      "description": "Illustrative shared gift with proposed voluntary contributions",
+      "kind": "ITEM",
+      "amountCents": 10000,
+      "split": {
+        "kind": "EXACT",
+        "shares": [
+          {"participantId": "a", "amountCents": 2000},
+          {"participantId": "b", "amountCents": 3000},
+          {"participantId": "c", "amountCents": 1000},
+          {"participantId": "d", "amountCents": 4000},
+          {"participantId": "e", "amountCents": 0}
+        ]
+      }
+    }
+  ]
+}

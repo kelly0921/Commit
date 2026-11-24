@@ -1,0 +1,29 @@
+{
+  "currency": "USD",
+  "quote": {
+    "merchantId": "fictional-merchant",
+    "quoteId": "illustrative-rooms",
+    "version": "1",
+    "termsHash": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "quotedTotalCents": 120000,
+  "participantIds": ["casey", "jordan", "morgan", "riley"],
+  "items": [
+    {
+      "id": "lodging",
+      "description": "Illustrative lodging portion: two private rooms and one shared room",
+      "kind": "ITEM",
+      "amountCents": 120000,
+      "split": {
+        "kind": "WEIGHTED",
+        "unitsLabel": "Proposed points: private room 2, shared room place 1",
+        "weights": [
+          {"participantId": "casey", "units": 2},
+          {"participantId": "jordan", "units": 2},
+          {"participantId": "morgan", "units": 1},
+          {"participantId": "riley", "units": 1}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# Source inventory
+
+The paths below are relative to the Commit repository. The November 12 consumer, November 12 OpenAI, November 12 merchant, and historical PayPal Sandbox runs have separate provenance. Editorial crops and copies go in `demo/assets/`.
+
+| Source path | Run and type | Supports | Claim boundary | Visual use |
+| --- | --- | --- | --- | --- |
+| `.staging/phone-walkthrough-final-2026-11-12/invite-preview.png` | Main $1,455 group, synthetic browser capture | Invitation and private-needs notice | No evidence of a physical phone | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/join-name.png` | Same run, synthetic | Participant enters a display name | No account verification | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/join-next-needs.png` | Same run, synthetic, offline interpreter | Direct handoff into private Needs | No live model call | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/equipment-question.png` | Same run, synthetic, offline interpreter | Specific rental clarification and unsaved draft | No live model call | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/agreement-intro.png` | Same run, synthetic | One agreement, itemized costs, payment is a later step | No acceptance or payment from viewing the sheet | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/agreement-acceptance.png` | Same run, synthetic | Uneven shares and Mina's private room benefit, exact consent | No PayPal authorization from accepting terms | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/agreement-accepted.png` | Same run, synthetic | Acceptance recorded and two others still need to accept | No verified hold | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/group-approval-stage.png` | Same run, fake-provider | Zero of four verified holds before payment approvals | No live PayPal state | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/checkout-continue.png` | Same run, fake-provider | Only the exact $405 share enters the handoff | No PayPal-hosted browser footage | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/checkout-verifying.png` | Same run, fake-provider | Buyer approval is followed by hold verification | Provider state is simulated in this run | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/group-verification-pending.png` | Same run, fake-provider | Group count stays at zero while Quinn's approval is pending, from Mina's view | No evidence of a real hold | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/ready-to-finalize.png` | Same run, fake-provider | Four verified test holds, $1,455 ready, organizer review | No charges yet | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/final-review.png` | Same run, fake-provider | Each share charged separately, explicit organizer CTA | No supplier fulfillment | Yes |
+| `.staging/phone-walkthrough-final-2026-11-12/confirmed.png` | Same run, fake-provider | $1,455 confirmed after four fake captures | No live PayPal settlement or supplier booking | Yes, with persistent fake-payment label |
+| `.staging/phone-walkthrough-final-2026-11-12/evidence.json`, `consumer.mjs` | Main and separate blocker runs, retained browser receipt and harness | Same-group amounts, four fake captures, separate blocked cohort, no live provider calls | No physical device or production PayPal proof | Reference |
+| `.staging/phone-walkthrough-final-2026-11-12/blocked-owner.png` | Separate group, synthetic participant-only view | Three accepted and an unmet private bathroom requirement blocks readiness | No connection to $1,455 group or merchant cohort | Yes, separate-group label |
+| `.staging/live-needs-conflict-final-2026-11-12/stay-conflicting-rooms.png`, `stay-conflicting-rooms.assertions.json`, `evidence.json`, `browser.mjs` | Live OpenAI, separate browser capture and retained evidence | OpenAI identifies a room conflict and returns an unsaved structured draft | No financial action or current phone-run model call | Yes, live OpenAI label |
+| `.staging/live-needs-conflict-final-2026-11-12/stay-conflicting-caps.png`, `stay-vague-bathroom.png` | Same live OpenAI run | Other real clarification states | No evidence of model-controlled constraints or payment | Alternate |
+| `.staging/phone-walkthrough-final-2026-11-12/merchant-feasibility.png`, `merchant-evidence.json`, `merchant.mjs` | Separate synthetic Merchant Studio simulation, 8% | One new feasible group, one remains blocked, $1,368 modeled TPV, $32 cost, feasible groups 1 to 2 | No offer publication, realized volume or revenue | Yes |
+| `.staging/devpost-capture/merchant.mjs`, `merchant-dashboard.png`, `merchant-simulation.png` | Planned browser recapture of the same synthetic 8% scenario | Current dashboard and simulation action | Separate from consumer payment and private blocker examples | Yes, if same metrics verify |
+| `docs/assets/canonical-february-2026-11-07/screens/13-confirmed.png`, `13-confirmed.assertions.json`, `retained-proof.json`, `docs/phase-5-sandbox-evidence.json` | Historical PayPal Sandbox, read-only Commit browser projection of a verified run | $1,393.80 historical Sandbox capture evidence and application confirmation | No current $1,455 continuity, production money, new provider reads or provider-hosted footage | Yes, crop out participant names and show receipt label |
+| `.staging/repriced-sandbox-live-2026-11-12/authorization-summary.json`, `verification.jsonl` | Separate Sandbox provider receipts, authorization-only evidence | Verified Sandbox holds in a different example | No capture claim for this run | Alternate, excluded from the cut |
+| `product-public/styles.css`, `assets/fonts/plus-jakarta-sans.ttf`, `assets/fonts/OFL-Plus-Jakarta-Sans.txt` | Current visual tokens and locally licensed font | Warm ivory, espresso, rust, sage, Plus Jakarta Sans | Editorial visuals do not represent product functionality | Yes |
+| `assets/brand/commit-common-yes.svg`, `assets/brand/commit-common-yes-white.svg`, `assets/brand/commit-common-yes-mark.svg`, `product-public/icons/commit-192.png` | Commit brand assets | Commit mark geometry and current app icon | No PayPal branding asset or affiliation claim | Use current warm app icon |
+
+No usable provider-hosted PayPal video, standalone browser recording, or final voiceover files were found in the reviewed evidence. The strongest available PayPal visual is the retained Commit receipt. The cut uses browser captures in sequence and adds motion in the edit.

@@ -1,0 +1,10 @@
+Run from the repository root.
+
+Build the visuals and silent AAC master:
+node demo/render-demo.mjs
+
+Integrate scene voice files from demo/voice without rendering visuals again:
+node demo/render-demo.mjs --voice
+
+Optional burned captions, using the final voice tracks:
+node demo/render-demo.mjs --voice --captions

@@ -1,0 +1,213 @@
+{
+  "prepared": "2026-11-04",
+  "revised": "2026-11-04",
+  "status": "READY_FOR_DESIGN_REVIEW",
+  "captureDate": "2026-11-02",
+  "currentConsumerImages": 16,
+  "proposalImages": 8,
+  "referenceImages": 2,
+  "merchantHistoricalImages": 1,
+  "merchantCaptureDate": "2026-10-13",
+  "implementationStarted": false,
+  "liveProviderOperations": 0,
+  "historicalEvidenceChanged": 0,
+  "originalApplicationFilesChanged": 0,
+  "protectedOriginalEvidenceHashesVerified": 19,
+  "originalProposalPreserved": "proposal/previous-2026-11-02/",
+  "originalNovember2SourcePreserved": "docs/assets/consumer-system-proposal-2026-11-02/",
+  "originalZip": "Pre-revision ZIP unchanged; not a revised-packet export",
+  "board": {
+    "source": "proposal/index.html",
+    "overviewSource": "proposal/overview.html",
+    "capture": "proposal/17-design-system-board.jpg",
+    "cssViewport": {
+      "width": 1536,
+      "height": 695
+    },
+    "nativeRaster": {
+      "width": 1521,
+      "height": 688
+    },
+    "provenance": "Actual browser viewport capture of overview document displaying seven labeled static proposal study captures. Not an application capture.",
+    "limitation": "Full-page Chrome capture timed out twice; complete HTML plus separate genuine viewport captures provided. No stitched or fake full-page screenshot."
+  },
+  "tokenContrast": {
+    "passed": 77,
+    "total": 77,
+    "applicationCertification": false
+  },
+  "responsiveStudies": {
+    "cases": 21,
+    "widths": [
+      320,
+      390,
+      430
+    ],
+    "horizontalOverflow": 0,
+    "undersizedSampleButtons": 0,
+    "applicationCertification": false
+  },
+  "remainingEvidence": [
+    "Actual application implementation is not authorized.",
+    "Same-route authoritative-readiness motion, rendered-app contrast/focus/sheets/reduced motion and full regression belong to the future Phase 1 gate.",
+    "No new real-device, hosted, provider, merchant or cold-user observations."
+  ],
+  "files": [
+    {
+      "filename": "00-START-HERE.md",
+      "sha256": "e17295b4245a09fecd5e1fdff649ffa050184338f72b3771d5e1b3d5d12f18cb"
+    },
+    {
+      "filename": "01-PASTE-THIS-PROMPT.txt",
+      "sha256": "2fc48e1debdca499cb050b6e014b2b1f9b8f3a99bf02c3aa3c8df3359d44e266"
+    },
+    {
+      "filename": "02-DESIGN-PROPOSAL.md",
+      "sha256": "ab266e275ede445ef99b440a35eabaad29d36418ce6f0b8befde02fc72d62716"
+    },
+    {
+      "filename": "REVISION-SUMMARY.md",
+      "sha256": "e02011e671b69b9009c2ef75cb758bdbfad8c66d0584190fca6ec68ae300fad9"
+    },
+    {
+      "filename": "current-app/01-group-authorized.jpg",
+      "sha256": "8433129bf3b4dc074c97239c22b96779f1366301aaa39c48d95f896dc11c5b96"
+    },
+    {
+      "filename": "current-app/02-group-needs-approval.jpg",
+      "sha256": "ab63cdee3c3c2ec5433eb6118d27a08a520a72ef06eb9d65c5d927aa22c546a6"
+    },
+    {
+      "filename": "current-app/03-group-ready.jpg",
+      "sha256": "a690d60b5ac39e82dd7ba35451e06f01928ebdce3e9c56df3dfaffc64965ac90"
+    },
+    {
+      "filename": "current-app/04-waiting-partial.jpg",
+      "sha256": "561dc0d06b40f5d1ef02c6ea7e33dc92bc6524cb021a63acb1c7243800c70c9b"
+    },
+    {
+      "filename": "current-app/05-waiting-ready.jpg",
+      "sha256": "c322734a52f79537ee1423cb1758a895386a1ccd8f8e7fb61095ddb209d050ef"
+    },
+    {
+      "filename": "current-app/06-needs.jpg",
+      "sha256": "dfb90b3cf234f1bc57ef0547e2f919cc5dc7907d10e29a4db6a0bdb24a2e3e0e"
+    },
+    {
+      "filename": "current-app/07-needs-review.jpg",
+      "sha256": "b1b8e5c21bb21836abf160a85e1589f6ff87cefdf31ecaf7e5233b00e0f565f9"
+    },
+    {
+      "filename": "current-app/08-proposal.jpg",
+      "sha256": "d8439a20b73b158311a151b938bc66090b187d16adaf23e619078542b30e262d"
+    },
+    {
+      "filename": "current-app/09-share.jpg",
+      "sha256": "e5b0aa37f4ed6166d92d502e2d42ed50f743ec24a24a2d1de83edcee612094c4"
+    },
+    {
+      "filename": "current-app/10-checking.jpg",
+      "sha256": "c64daa6978bb2b5d687f6f66b8e17c951127c2483638d4f7b387661825e1dc92"
+    },
+    {
+      "filename": "current-app/11-fresh-consent.jpg",
+      "sha256": "be8dfec2d842d463cd389014be4fa0354b8a4c30dd8e7f01ad7e6ad124cbe66c"
+    },
+    {
+      "filename": "current-app/12-final-review.jpg",
+      "sha256": "085c059fa9f2c150e2deff06823b4777ad941fc6cd9d9f2fa2c338d2c4c1edc9"
+    },
+    {
+      "filename": "current-app/13-finalizing.jpg",
+      "sha256": "25f485cd53b414140ad5bbd3783c945c45c62a6fd77f1a03e71c9ddff20691e9"
+    },
+    {
+      "filename": "current-app/14-confirmed.jpg",
+      "sha256": "8af778c8d075c682b53133fc7cbfd43acb3059cfa458cf6027a461a4a520eec7"
+    },
+    {
+      "filename": "current-app/15-activity.jpg",
+      "sha256": "1af246332b41365d5e9fd7190363af4b5140fe5e9ef4c2b13a22701db2884bf1"
+    },
+    {
+      "filename": "current-app/16-you.jpg",
+      "sha256": "26c2f3bc64a65d14de3bc5fa32f8c6a746e2553efe06544b4ce4e03d881bdd8e"
+    },
+    {
+      "filename": "references/02-green-primary.png",
+      "sha256": "179e38ebb1e0f14cf52abd48d2cc972b6ed810380b08936230bcfaa25650be73"
+    },
+    {
+      "filename": "references/04-orange-financial.png",
+      "sha256": "7aee3a48c88ccac2d1e4431bed0029149f2976b334b526f058dc7c91dffe9f81"
+    },
+    {
+      "filename": "merchant-historical/merchant-impact-2026-10-13.jpg",
+      "sha256": "f5c97cdc6712ab737c744a637dd1625bc83bb15a982b71311c2a4ced1e89d75e"
+    },
+    {
+      "filename": "proposal/17-design-system-board.jpg",
+      "sha256": "0213654303292852baaf0223ea99be4d127d92bec8711ac820729858d0206c1d"
+    },
+    {
+      "filename": "proposal/study-1.jpg",
+      "sha256": "1deb7bc52fe2260afc7a24efa8413bc416b78a540696d134086e7caccfcf9b2b"
+    },
+    {
+      "filename": "proposal/study-2.jpg",
+      "sha256": "ea4b6a1c14e57daa381d3404518e6b5dcc6f65d6f99ee7fd678cc86e5acb3380"
+    },
+    {
+      "filename": "proposal/study-3.jpg",
+      "sha256": "86d297be53af5f1caec00022c9be5739527ee69f630a4a980ab237cd5fb77917"
+    },
+    {
+      "filename": "proposal/study-4.jpg",
+      "sha256": "c41ab430e6b5c9bc5a3574f1f624becc9dac7750756151f4b25cfa11bf18e8b1"
+    },
+    {
+      "filename": "proposal/study-5.jpg",
+      "sha256": "144a71a7f6915f1e8c013434d9f60ce3aa60a72aef50a9cce8e03ff78105b6bd"
+    },
+    {
+      "filename": "proposal/study-6.jpg",
+      "sha256": "e3f86113f3121cd531eda7f1315efb8d20987b8362f15fa090b5ad02b807a3ab"
+    },
+    {
+      "filename": "proposal/study-7.jpg",
+      "sha256": "d663be2f0566e17bbbb00a9ab8b4a71065894901ac9d41aa46584fd3796d9043"
+    },
+    {
+      "filename": "proposal/index.html",
+      "sha256": "a0ee93a6acc8177c38c2639b93af2636f5a31fe07daba82bdaaf90fe04352179"
+    },
+    {
+      "filename": "proposal/overview.html",
+      "sha256": "0a97d898878724310172932f0593a8097def9235ff12f1829e23605b3b60e8f0"
+    },
+    {
+      "filename": "proposal/board.css",
+      "sha256": "238067e7c526c2225775bbc5545d09df7cf46f5484bbd94ed67ec9543ecda4c2"
+    },
+    {
+      "filename": "proposal/overview.css",
+      "sha256": "efec523c0faf616c209baacd9bee6b2dce73cdce1b6dd6693ec7e0fb03bc74ac"
+    },
+    {
+      "filename": "proposal/tokens.proposed.css",
+      "sha256": "bc7454f98243d866fdf4d87909066bfd2542082a44f49e29e3577697dc13830c"
+    },
+    {
+      "filename": "proposal/token-contrast.json",
+      "sha256": "124c11b0cc466ed0bfaefc3996bf9a4a707eb352d944aac113d84c5216bf5ea5"
+    },
+    {
+      "filename": "proposal/study-captures.json",
+      "sha256": "0bf504534c18dfc6670e03aefcca64871a6ab7bc105ca1b6ee2dc1d95dee9b1d"
+    },
+    {
+      "filename": "proposal/study-responsive.json",
+      "sha256": "887bce3d37cfd2313a07cf5a740f442bb87f5e104a762797d36b5b52e97714f1"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+1
+00:00:00,180 --> 00:00:04,723
+Four friends want the same stay. Each
+needs something different, and nobody
+
+2
+00:00:04,778 --> 00:00:07,154
+wants to front the whole purchase.
+
+3
+00:00:07,209 --> 00:00:12,017
+PayPal can process a payment once there is
+a transaction. Commit helps the group
+
+4
+00:00:12,072 --> 00:00:14,765
+agree on what each person gets and pays.
+
+5
+00:00:15,180 --> 00:00:20,407
+Open the invite and tell Commit what works
+for you. Your budget and private needs
+
+6
+00:00:20,462 --> 00:00:21,826
+stay private.
+
+7
+00:00:21,881 --> 00:00:26,711
+The walkthrough shows a rental question.
+In this separate live OpenAI run,
+
+8
+00:00:26,766 --> 00:00:31,765
+conflicting room requirements become one
+decision the participant can review.
+
+9
+00:00:32,180 --> 00:00:37,553
+Commit uses the agreed items and saved
+requirements to check whether a split
+
+10
+00:00:37,608 --> 00:00:40,945
+works. Everyone reviews the same
+agreement.
+
+11
+00:00:41,000 --> 00:00:46,496
+Private rooms, shared beds and equipment
+can carry different costs. These four
+
+12
+00:00:46,551 --> 00:00:49,765
+shares are 405, 405, 350 and 295 dollars.
+
+13
+00:00:50,180 --> 00:00:54,602
+In another group, three people accept. A
+fourth needs a private bathroom. Commit
+
+14
+00:00:54,657 --> 00:00:57,765
+keeps that reason private and keeps
+checkout blocked.
+
+15
+00:00:58,180 --> 00:01:04,110
+Each participant accepts their own items,
+benefits and share. While others are still
+
+16
+00:01:04,165 --> 00:01:07,351
+reviewing, Commit says who needs to act.
+
+17
+00:01:07,406 --> 00:01:13,149
+After all four accept, payment approval
+opens. Quinn reviews the exact 405 dollar
+
+18
+00:01:13,204 --> 00:01:16,765
+share and starts the simulated PayPal
+handoff.
+
+19
+00:01:17,180 --> 00:01:21,838
+After the buyer approves, Commit checks
+the provider’s hold. The group counter
+
+20
+00:01:21,893 --> 00:01:25,765
+stays at zero while the first approval is
+still being verified.
+
+21
+00:01:26,180 --> 00:01:30,633
+This separate historical run used PayPal
+Sandbox. The retained Commit receipt shows
+
+22
+00:01:30,688 --> 00:01:33,765
+verified captures totaling 1,393 dollars
+and 80 cents.
+
+23
+00:01:34,180 --> 00:01:38,714
+Merchant Studio shows anonymous group
+demand before checkout. The merchant
+
+24
+00:01:38,769 --> 00:01:41,116
+simulates an eight percent offer.
+
+25
+00:01:41,171 --> 00:01:45,972
+One price-blocked group becomes feasible.
+Another stays blocked by requirements
+
+26
+00:01:46,027 --> 00:01:47,306
+beyond price.
+
+27
+00:01:47,361 --> 00:01:52,269
+The newly feasible group represents 1,368
+dollars in modeled PayPal volume and 32
+
+28
+00:01:52,324 --> 00:01:54,243
+dollars in discount cost.
+
+29
+00:01:54,298 --> 00:01:57,765
+Publication and fresh consumer approvals
+would follow.
+
+30
+00:01:58,180 --> 00:02:04,167
+Back in the 1,455 dollar walkthrough, four
+verified holds make the group ready. The
+
+31
+00:02:04,222 --> 00:02:08,300
+funds are held, and the organizer owns the
+next step.
+
+32
+00:02:08,355 --> 00:02:13,833
+The final review shows all four exact
+amounts and states that each share is
+
+33
+00:02:13,888 --> 00:02:19,112
+charged separately. The organizer
+explicitly finalizes the 1,455 dollar
+
+34
+00:02:19,167 --> 00:02:20,765
+group payment.
+
+35
+00:02:21,180 --> 00:02:25,924
+Commit confirms the group payment after
+all four fake captures succeed. The
+
+36
+00:02:25,979 --> 00:02:28,848
+verified captured total is 1,455 dollars.
+
+37
+00:02:28,903 --> 00:02:32,765
+This test payment created no supplier
+order or reservation.
+
+38
+00:02:33,180 --> 00:02:38,254
+AI handles ambiguity. Commit protects the
+agreement. People authorize the payment,
+
+39
+00:02:38,309 --> 00:02:40,491
+and PayPal handles the money.
+
+40
+00:02:40,546 --> 00:02:43,765
+Commit turns blocked group intent into
+checkout.

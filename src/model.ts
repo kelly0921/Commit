@@ -3,8 +3,16 @@ export type Operation = 'create' | 'authorize' | 'capture' | 'void';
 export type State = 'NEW' | 'CREATED' | 'PAYER_APPROVED' | 'AUTHORIZED' | 'VOIDED' | 'CAPTURE_PENDING' | 'CAPTURED' | 'BLOCKED';
 export type Money = { value: string; currencyCode: string };
 export type Authorization = { id: string; status: string; amount: Money; expirationTime?: string; createTime?: string };
-export type Capture = { id: string; status: string; amount: Money };
-export type Order = { id: string; status: string; intent?: string; amount?: Money; authorizations: Authorization[]; captures: Capture[] };
+export type Capture = { id: string; status: string; amount: Money; authorizationId?:string; orderId?:string; finalCapture?:boolean; customId?:string };
+export type Refund = {id:string;status:string;amount:Money;captureId?:string};
+export type CaptureGateway = Pick<PayPalGateway,'getOrder'|'getAuthorization'|'getCapture'|'voidAuthorization'> & {
+  captureAuthorization(id:string,amount:string,requestId:string,mockCode?:'AUTHORIZATION_EXPIRED'):Promise<ApiResult<Capture>>;
+  refundCapture(id:string,requestId:string):Promise<ApiResult<Refund>>;
+  getRefund(id:string):Promise<ApiResult<Refund>>;
+};
+export type Order = { id: string; status: string; intent?: string; amount?: Money; authorizations: Authorization[]; captures: Capture[];
+  unitCount?: number; referenceId?: string; customId?: string; merchantId?: string; approvalUrl?: string;refunds?:Refund[] };
+export type AuthorizationOrderInput = {amount: Money; description: string; returnUrl: string; cancelUrl: string};
 export type ApiResult<T> = { resource: T; debugId?: string; httpStatus: number };
 export type PaymentSpike = {
   id: string;
@@ -32,7 +40,7 @@ export type PaymentSpike = {
 };
 
 export interface PayPalGateway {
-  createAuthorizationOrder(id: string, requestId: string): Promise<ApiResult<Order>>;
+  createAuthorizationOrder(id: string, requestId: string, input?: AuthorizationOrderInput): Promise<ApiResult<Order>>;
   getOrder(id: string): Promise<ApiResult<Order>>;
   authorizeOrder(id: string, requestId: string): Promise<ApiResult<Order>>;
   getAuthorization(id: string): Promise<ApiResult<Authorization>>;

@@ -1,0 +1,25 @@
+Act as a senior consumer-product designer, interaction designer, and payments-UX reviewer. Review the attached Commit review packet critically and thoroughly. Do not implement anything or assume the proposed redesign is already implemented.
+
+Read 00-START-HERE.md first. Inspect every current-app screenshot individually, then the two references, the proposed design board, CSS tokens and 02-DESIGN-PROPOSAL.md. Cite exact filenames for your findings. If you cannot inspect an attachment, say which one before drawing conclusions about it.
+
+Commit helps groups agree on one shared purchase and approve their own exact shares without anyone fronting the full amount. It is a social group-commerce product. The ski weekend is demo context. Green is reference 2, our primary visual identity; orange is reference 4, our financial-polish reference. Reference amounts, photos, donuts, extra tabs, nudges and unsupported features are not requirements.
+
+Evaluate:
+1. Whether a new person would understand the product category and each screen's group state, own status and next action within 2–3 seconds.
+2. People-first hierarchy, interaction density, mobile-app feeling, visual distinctiveness, typography, spacing, surfaces, color, initials and connected-path storytelling.
+3. Each state's financial clarity: own share vs group total; approval vs authorization vs capture; checking vs verified; readiness vs completed payment; changed terms and fresh consent; no false lodging-reservation promise.
+4. Continuity across Group, Needs, Proposal, Share, Waiting, Ready, final review, Finalizing, Confirmed, Activity and You. Review the older merchant image separately, with its date limitation.
+5. Whether the proposed system solves the actual problems and meaningfully translates references 2 and 4. Challenge the proposal rather than rubber-stamping it.
+6. Accessibility risks and evidence gaps. Static screenshots cannot certify focus, screen-reader behavior, actual touch targets, reduced motion, animation triggers or payment correctness. Mark observed facts, inferences and items needing interaction/source tests separately.
+
+Preserve Group → People → Collective progress → Own state/action → Purchase context. Keep Group · Activity · You navigation. Use supported controls and current data only. No new features, routes, social mechanics, suppliers or payment/solver/consent/authority changes. If an idea needs new behavior or data, label it OUT OF SCOPE. Reduce visible explanation through hierarchy and existing disclosures while retaining critical financial warnings.
+
+Return:
+A. A candid overall verdict and the five highest-impact issues.
+B. A screen-by-screen table: filename, what works, specific issue, user consequence, precise in-scope correction, priority (P0 misleading/blocking; P1 clarity/usability; P2 polish) and confidence.
+C. A proposal review: what to keep, change or reject, including exact token/component recommendations. Distinguish current-app weaknesses from deficiencies in the proposed system.
+D. A cross-flow financial-language and trust audit. Do not mistake independent state fixtures for one continuous transaction.
+E. Missing evidence required before judging interaction quality or declaring the app ready for users.
+F. A focused Phase 1 brief with at most five changes, clear acceptance checks, and either READY TO IMPLEMENT PHASE 1 or REVISE PROPOSAL FIRST. That verdict concerns design readiness only, not deployment/payment/production certification.
+
+Be specific and evidence-based. Do not write code, start a full redesign or invent supported capabilities.

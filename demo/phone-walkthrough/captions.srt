@@ -1,0 +1,138 @@
+1
+00:00:00,000 --> 00:00:04,615
+Four friends want the same stay. Each
+needs something different, and nobody
+
+2
+00:00:04,615 --> 00:00:09,615
+wants to front the whole purchase.
+PayPal can process payment once there is
+
+3
+00:00:09,615 --> 00:00:14,615
+a transaction. Commit helps the group
+agree on what each person gets and
+
+4
+00:00:14,615 --> 00:00:15,000
+pays.
+
+5
+00:00:15,000 --> 00:00:22,057
+We follow Quinn, the organizer, on one
+screen. Quinn enters a private room
+
+6
+00:00:22,057 --> 00:00:28,029
+requirement and a hard spending limit.
+Commit turns those words into
+
+7
+00:00:28,029 --> 00:00:34,000
+structured needs that Quinn can review.
+The spending limit stays private.
+
+8
+00:00:34,000 --> 00:00:43,921
+Quinn assigns each room and adds equipment
+rental for the person who needs
+
+9
+00:00:43,921 --> 00:00:55,368
+it. The four shares are 405, 405, 350
+and 295 dollars. The group reviews and
+
+10
+00:00:55,368 --> 00:01:03,000
+accepts those exact terms before anybody
+can start payment approval.
+
+11
+00:01:03,000 --> 00:01:10,719
+Once all four accept, Quinn reviews the
+exact 405 dollar share and approves
+
+12
+00:01:10,719 --> 00:01:18,438
+a simulated hold. Back in Commit, the
+payment is still being checked. A
+
+13
+00:01:18,438 --> 00:01:26,156
+buyer approval and a verified hold are
+two separate states. The group screen
+
+14
+00:01:26,156 --> 00:01:33,281
+updates to one verified hold when
+Quinn’s approval is verified. The other
+
+15
+00:01:33,281 --> 00:01:39,219
+participants approve their own amounts
+in separate sessions, and their
+
+16
+00:01:39,219 --> 00:01:41,000
+progress updates here.
+
+17
+00:01:41,000 --> 00:01:47,923
+All four holds are verified. Quinn
+reviews the four charges and explicitly
+
+18
+00:01:47,923 --> 00:01:54,269
+finalizes the group payment. Commit
+confirms 1,455 dollars after all four
+
+19
+00:01:54,269 --> 00:01:56,000
+simulated captures succeed.
+
+20
+00:01:56,000 --> 00:02:00,545
+An unmet private bathroom requirement
+blocks checkout in this separate
+
+21
+00:02:00,545 --> 00:02:01,000
+group.
+
+22
+00:02:01,000 --> 00:02:07,000
+In a separate live OpenAI test, Commit
+asks which room requirement to keep.
+
+23
+00:02:07,000 --> 00:02:12,133
+In the historical PayPal Sandbox run,
+four verified captures totaled 1,393
+
+24
+00:02:12,133 --> 00:02:14,000
+dollars and 80 cents.
+
+25
+00:02:14,000 --> 00:02:19,625
+Merchant Studio shows anonymous group
+demand. An eight percent scenario
+
+26
+00:02:19,625 --> 00:02:26,375
+makes one group feasible and leaves
+another blocked. That is 1,368 dollars
+
+27
+00:02:26,375 --> 00:02:32,000
+of modeled PayPal volume and 32 dollars
+in discount cost.
+
+28
+00:02:32,000 --> 00:02:38,875
+AI handles ambiguity. Commit protects
+the agreement. People authorize the
+
+29
+00:02:38,875 --> 00:02:43,000
+payment, and PayPal handles the money.

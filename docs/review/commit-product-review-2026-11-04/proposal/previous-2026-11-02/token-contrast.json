@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-02",
+  "status": "PASS",
+  "method": "WCAG sRGB relative luminance on proposed solid tokens; normal text 4.5:1; controls/graphical indicators 3:1. Not a certification or a rendered-app accessibility pass.",
+  "checks": [
+    {
+      "fg": "ink",
+      "bg": "canvas",
+      "required": 4.5,
+      "ratio": 13.995,
+      "foreground": "#2D251B",
+      "background": "#FAF6EE",
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "canvas",
+      "required": 4.5,
+      "ratio": 5.691,
+      "foreground": "#6B6053",
+      "background": "#FAF6EE",
+      "pass": true
+    },
+    {
+      "fg": "ink",
+      "bg": "surface",
+      "required": 4.5,
+      "ratio": 14.84,
+      "foreground": "#2D251B",
+      "background": "#FFFDF8",
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "surface",
+      "required": 4.5,
+      "ratio": 6.035,
+      "foreground": "#6B6053",
+      "background": "#FFFDF8",
+      "pass": true
+    },
+    {
+      "fg": "ink",
+      "bg": "surface-quiet",
+      "required": 4.5,
+      "ratio": 12.336,
+      "foreground": "#2D251B",
+      "background": "#F1E7D9",
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "surface-quiet",
+      "required": 4.5,
+      "ratio": 5.016,
+      "foreground": "#6B6053",
+      "background": "#F1E7D9",
+      "pass": true
+    },
+    {
+      "fg": "ink",
+      "bg": "financial-well",
+      "required": 4.5,
+      "ratio": 12.572,
+      "foreground": "#2D251B",
+      "background": "#F3E9DC",
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "financial-well",
+      "required": 4.5,
+      "ratio": 5.112,
+      "foreground": "#6B6053",
+      "background": "#F3E9DC",
+      "pass": true
+    },
+    {
+      "fg": "ink",
+      "bg": "apricot",
+      "required": 4.5,
+      "ratio": 11.378,
+      "foreground": "#2D251B",
+      "background": "#F6DBC3",
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "apricot",
+      "required": 4.5,
+      "ratio": 4.627,
+      "foreground": "#6B6053",
+      "background": "#F6DBC3",
+      "pass": true
+    },
+    {
+      "fg": "on-dark",
+      "bg": "action",
+      "required": 4.5,
+      "ratio": 5.306,
+      "foreground": "#FFFDF8",
+      "background": "#AD4E25",
+      "pass": true
+    },
+    {
+      "fg": "on-dark",
+      "bg": "action-hover",
+      "required": 4.5,
+      "ratio": 7.152,
+      "foreground": "#FFFDF8",
+      "background": "#913D1C",
+      "pass": true
+    },
+    {
+      "fg": "progress",
+      "bg": "progress-soft",
+      "required": 4.5,
+      "ratio": 5.285,
+      "foreground": "#526735",
+      "background": "#E9EEDA",
+      "pass": true
+    },
+    {
+      "fg": "progress",
+      "bg": "surface",
+      "required": 4.5,
+      "ratio": 6.166,
+      "foreground": "#526735",
+      "background": "#FFFDF8",
+      "pass": true
+    },
+    {
+      "fg": "on-dark",
+      "bg": "progress",
+      "required": 4.5,
+      "ratio": 6.166,
+      "foreground": "#FFFDF8",
+      "background": "#526735",
+      "pass": true
+    },
+    {
+      "fg": "action",
+      "bg": "canvas",
+      "required": 4.5,
+      "ratio": 5.004,
+      "foreground": "#AD4E25",
+      "background": "#FAF6EE",
+      "pass": true
+    },
+    {
+      "fg": "action",
+      "bg": "action-soft",
+      "required": 4.5,
+      "ratio": 4.67,
+      "foreground": "#AD4E25",
+      "background": "#FCECDD",
+      "pass": true
+    },
+    {
+      "fg": "pending",
+      "bg": "pending-soft",
+      "required": 4.5,
+      "ratio": 5.348,
+      "foreground": "#855318",
+      "background": "#F9E7D0",
+      "pass": true
+    },
+    {
+      "fg": "error",
+      "bg": "error-soft",
+      "required": 4.5,
+      "ratio": 5.853,
+      "foreground": "#A1392D",
+      "background": "#FBEDE7",
+      "pass": true
+    },
+    {
+      "fg": "financial-ink",
+      "bg": "financial-well",
+      "required": 4.5,
+      "ratio": 10.91,
+      "foreground": "#432B1F",
+      "background": "#F3E9DC",
+      "pass": true
+    },
+    {
+      "fg": "on-dark",
+      "bg": "financial-ink",
+      "required": 4.5,
+      "ratio": 12.879,
+      "foreground": "#FFFDF8",
+      "background": "#432B1F",
+      "pass": true
+    },
+    {
+      "fg": "control-border",
+      "bg": "canvas",
+      "required": 3,
+      "ratio": 3.229,
+      "foreground": "#978774",
+      "background": "#FAF6EE",
+      "pass": true
+    },
+    {
+      "fg": "control-border",
+      "bg": "surface",
+      "required": 3,
+      "ratio": 3.424,
+      "foreground": "#978774",
+      "background": "#FFFDF8",
+      "pass": true
+    },
+    {
+      "fg": "focus",
+      "bg": "canvas",
+      "required": 3,
+      "ratio": 5.004,
+      "foreground": "#AD4E25",
+      "background": "#FAF6EE",
+      "pass": true
+    }
+  ],
+  "passed": 24,
+  "total": 24
+}

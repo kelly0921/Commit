@@ -1,0 +1,104 @@
+{
+  "prepared": "2026-11-04",
+  "captureDate": "2026-11-02",
+  "currentConsumerImages": 16,
+  "proposalImages": 1,
+  "referenceImages": 2,
+  "merchantHistoricalImages": 1,
+  "merchantCaptureDate": "2026-10-13",
+  "implementationStarted": false,
+  "liveProviderOperations": 0,
+  "historicalEvidenceChanged": 0,
+  "originalApplicationFilesChanged": 0,
+  "copyHashesVerified": true,
+  "files": [
+    {
+      "filename": "current-app/01-group-authorized.jpg",
+      "sha256": "8433129bf3b4dc074c97239c22b96779f1366301aaa39c48d95f896dc11c5b96"
+    },
+    {
+      "filename": "current-app/02-group-needs-approval.jpg",
+      "sha256": "ab63cdee3c3c2ec5433eb6118d27a08a520a72ef06eb9d65c5d927aa22c546a6"
+    },
+    {
+      "filename": "current-app/03-group-ready.jpg",
+      "sha256": "a690d60b5ac39e82dd7ba35451e06f01928ebdce3e9c56df3dfaffc64965ac90"
+    },
+    {
+      "filename": "current-app/04-waiting-partial.jpg",
+      "sha256": "561dc0d06b40f5d1ef02c6ea7e33dc92bc6524cb021a63acb1c7243800c70c9b"
+    },
+    {
+      "filename": "current-app/05-waiting-ready.jpg",
+      "sha256": "c322734a52f79537ee1423cb1758a895386a1ccd8f8e7fb61095ddb209d050ef"
+    },
+    {
+      "filename": "current-app/06-needs.jpg",
+      "sha256": "dfb90b3cf234f1bc57ef0547e2f919cc5dc7907d10e29a4db6a0bdb24a2e3e0e"
+    },
+    {
+      "filename": "current-app/07-needs-review.jpg",
+      "sha256": "b1b8e5c21bb21836abf160a85e1589f6ff87cefdf31ecaf7e5233b00e0f565f9"
+    },
+    {
+      "filename": "current-app/08-proposal.jpg",
+      "sha256": "d8439a20b73b158311a151b938bc66090b187d16adaf23e619078542b30e262d"
+    },
+    {
+      "filename": "current-app/09-share.jpg",
+      "sha256": "e5b0aa37f4ed6166d92d502e2d42ed50f743ec24a24a2d1de83edcee612094c4"
+    },
+    {
+      "filename": "current-app/10-checking.jpg",
+      "sha256": "c64daa6978bb2b5d687f6f66b8e17c951127c2483638d4f7b387661825e1dc92"
+    },
+    {
+      "filename": "current-app/11-fresh-consent.jpg",
+      "sha256": "be8dfec2d842d463cd389014be4fa0354b8a4c30dd8e7f01ad7e6ad124cbe66c"
+    },
+    {
+      "filename": "current-app/12-final-review.jpg",
+      "sha256": "085c059fa9f2c150e2deff06823b4777ad941fc6cd9d9f2fa2c338d2c4c1edc9"
+    },
+    {
+      "filename": "current-app/13-finalizing.jpg",
+      "sha256": "25f485cd53b414140ad5bbd3783c945c45c62a6fd77f1a03e71c9ddff20691e9"
+    },
+    {
+      "filename": "current-app/14-confirmed.jpg",
+      "sha256": "8af778c8d075c682b53133fc7cbfd43acb3059cfa458cf6027a461a4a520eec7"
+    },
+    {
+      "filename": "current-app/15-activity.jpg",
+      "sha256": "1af246332b41365d5e9fd7190363af4b5140fe5e9ef4c2b13a22701db2884bf1"
+    },
+    {
+      "filename": "current-app/16-you.jpg",
+      "sha256": "26c2f3bc64a65d14de3bc5fa32f8c6a746e2553efe06544b4ce4e03d881bdd8e"
+    },
+    {
+      "filename": "proposal/17-design-system-board.jpg",
+      "sha256": "f7363940830c52789536b3805fb799088080d2758504d79c6b235ef40542255f"
+    },
+    {
+      "filename": "proposal/tokens.proposed.css",
+      "sha256": "55a39b0278feaaa9fa3478a54ea2f0f4463ade9e04a03bd96903d938cbcf6544"
+    },
+    {
+      "filename": "proposal/token-contrast.json",
+      "sha256": "52ee66a024d2375ae5ba217e40dfc92c4f843ef0992de89e4239dd28254745ef"
+    },
+    {
+      "filename": "references/02-green-primary.png",
+      "sha256": "179e38ebb1e0f14cf52abd48d2cc972b6ed810380b08936230bcfaa25650be73"
+    },
+    {
+      "filename": "references/04-orange-financial.png",
+      "sha256": "7aee3a48c88ccac2d1e4431bed0029149f2976b334b526f058dc7c91dffe9f81"
+    },
+    {
+      "filename": "merchant-historical/merchant-impact-2026-10-13.jpg",
+      "sha256": "f5c97cdc6712ab737c744a637dd1625bc83bb15a982b71311c2a4ced1e89d75e"
+    }
+  ]
+}

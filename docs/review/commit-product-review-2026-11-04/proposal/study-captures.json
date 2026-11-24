@@ -1,0 +1,171 @@
+{
+  "entries": [
+    {
+      "filename": "study-1.jpg",
+      "capturedAt": "2026-11-04T21:44:29.327Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Vermont Ski Weekend",
+        "3 of 4 in"
+      ],
+      "scrollHeight": 844,
+      "scrollWidth": 390,
+      "title": "Commit visual study 1 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 390,
+        "height": 843
+      },
+      "sha256": "1deb7bc52fe2260afc7a24efa8413bc416b78a540696d134086e7caccfcf9b2b",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    },
+    {
+      "filename": "study-2.jpg",
+      "capturedAt": "2026-11-04T21:44:30.075Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Vermont Ski Weekend",
+        "3 of 4 in"
+      ],
+      "scrollHeight": 851,
+      "scrollWidth": 375,
+      "title": "Commit visual study 2 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 375,
+        "height": 811
+      },
+      "sha256": "ea4b6a1c14e57daa381d3404518e6b5dcc6f65d6f99ee7fd678cc86e5acb3380",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    },
+    {
+      "filename": "study-3.jpg",
+      "capturedAt": "2026-11-04T21:44:30.851Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Vermont Ski Weekend",
+        "Everyone’s in"
+      ],
+      "scrollHeight": 844,
+      "scrollWidth": 390,
+      "title": "Commit visual study 3 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 390,
+        "height": 843
+      },
+      "sha256": "86d297be53af5f1caec00022c9be5739527ee69f630a4a980ab237cd5fb77917",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    },
+    {
+      "filename": "study-4.jpg",
+      "capturedAt": "2026-11-04T21:44:31.563Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Your share"
+      ],
+      "scrollHeight": 844,
+      "scrollWidth": 390,
+      "title": "Commit visual study 4 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 390,
+        "height": 843
+      },
+      "sha256": "c41ab430e6b5c9bc5a3574f1f624becc9dac7750756151f4b25cfa11bf18e8b1",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    },
+    {
+      "filename": "study-5.jpg",
+      "capturedAt": "2026-11-04T21:44:32.599Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Price + termschanged"
+      ],
+      "scrollHeight": 844,
+      "scrollWidth": 390,
+      "title": "Commit visual study 5 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 390,
+        "height": 843
+      },
+      "sha256": "144a71a7f6915f1e8c013434d9f60ce3aa60a72aef50a9cce8e03ff78105b6bd",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    },
+    {
+      "filename": "study-6.jpg",
+      "capturedAt": "2026-11-04T21:44:33.207Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Group paymentconfirmed"
+      ],
+      "scrollHeight": 846,
+      "scrollWidth": 375,
+      "title": "Commit visual study 6 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 375,
+        "height": 811
+      },
+      "sha256": "e3f86113f3121cd531eda7f1315efb8d20987b8362f15fa090b5ad02b807a3ab",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    },
+    {
+      "filename": "study-7.jpg",
+      "capturedAt": "2026-11-04T21:47:09.994Z",
+      "cssViewport": {
+        "height": 844,
+        "width": 390
+      },
+      "fontLoaded": true,
+      "headings": [
+        "Activity",
+        "Your approval is needed",
+        "A plan that fits your group",
+        "Sarah is in"
+      ],
+      "scrollHeight": 844,
+      "scrollWidth": 390,
+      "title": "Commit visual study 7 · NOT IMPLEMENTED",
+      "kind": "Illustrative proposal component, NOT IMPLEMENTED; independent fictional fixture; no actions",
+      "nativeRaster": {
+        "width": 390,
+        "height": 843
+      },
+      "sha256": "d663be2f0566e17bbbb00a9ab8b4a71065894901ac9d41aa46584fd3796d9043",
+      "capture": "Browser viewport capture, not full document; no cropping, stitching or image editing",
+      "limitations": "Static illustrative component study; commercial actions disconnected/not implemented. Full disclosure sheets and interaction correctness not demonstrated."
+    }
+  ]
+}

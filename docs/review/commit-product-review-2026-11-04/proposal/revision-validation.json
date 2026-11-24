@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-04",
+  "status": "PROPOSAL_ONLY",
+  "baselineFiles": 992,
+  "existingFilesUnchanged": 986,
+  "changedExistingFiles": [
+    "docs/review/commit-product-review-2026-11-04/00-START-HERE.md",
+    "docs/review/commit-product-review-2026-11-04/02-DESIGN-PROPOSAL.md",
+    "docs/review/commit-product-review-2026-11-04/proposal/17-design-system-board.jpg",
+    "docs/review/commit-product-review-2026-11-04/proposal/token-contrast.json",
+    "docs/review/commit-product-review-2026-11-04/proposal/tokens.proposed.css",
+    "docs/review/commit-product-review-2026-11-04/REVIEW-METADATA.json"
+  ],
+  "applicationChanges": 0,
+  "historicalConsumerImagesChanged": 0,
+  "historicalMerchantImagesChanged": 0,
+  "originalNovember2ProposalChanged": false,
+  "liveProviderOperations": 0,
+  "offerPublications": 0,
+  "deployment": false,
+  "tokenContrast": {
+    "passed": 77,
+    "total": 77,
+    "status": "PASS"
+  },
+  "secretScan": {
+    "textFiles": 32,
+    "configuredLeaks": 0
+  },
+  "applicationRegression": "Not rerun or claimed: application/test code unchanged. Historical October 19 receipt remains separately dated.",
+  "scope": "Await visual-system review. Phase 1 has not started."
+}
